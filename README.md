@@ -2,7 +2,6 @@
 
 <img src="./assets/header.svg" width="100%" alt="Conan" />
 
-<h1>Hi, I'm Conan 👋</h1>
 <h3>Backend & Platform Engineer | Payments · Partner Integrations · High Availability · AX</h3>
 
 <p>
