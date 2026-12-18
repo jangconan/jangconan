@@ -70,5 +70,6 @@ These days I also bring AI agents into how engineering teams build and operate s
 <h2>── Connect With Me ──</h2>
 
 <a href="https://www.linkedin.com/in/jangconan/"><img src="https://img.shields.io/badge/LinkedIn-334155?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://jangconan.github.io"><img src="https://img.shields.io/badge/Blog-334155?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
 
 </div>
