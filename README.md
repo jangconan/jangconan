@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=timeAuto&height=120&section=header&text=Conan&fontSize=80&animation=fadeIn" />
+<img src="./assets/header.svg" width="100%" alt="Conan" />
 
 <h1>Hi, I'm Conan 👋</h1>
 <h3>Backend & Platform Engineer | Payments · Partner Integrations · High Availability · AX</h3>
